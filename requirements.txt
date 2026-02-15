@@ -1,0 +1,12 @@
+langchain==0.3.14
+langchain-community==0.3.14
+chromadb==0.5.23
+sentence-transformers==3.3.1
+fastapi==0.115.6
+uvicorn==0.34.0
+pypdf==5.1.0
+python-dotenv==1.0.1
+pydantic==2.10.4
+ragas==0.2.8
+ollama==0.4.5
+python-multipart==0.0.20
